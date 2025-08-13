@@ -1,0 +1,56 @@
+/* Reset some defaults */
+body, h1, h2, h3, p, ul {
+    margin: 0;
+    padding: 0;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+
+/* Header styling */
+header {
+    background: #333;
+    color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+/* Main sections */
+main section {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* List styling */
+ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+/* Card box model example */
+.card {
+    background: #e9f7ff;
+    padding: 15px; /* padding */
+    border: 2px solid #007acc; /* border */
+    margin-top: 15px; /* margin */
+    border-radius: 4px;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #333;
+    color: white;
+    border-radius: 6px;
+}
